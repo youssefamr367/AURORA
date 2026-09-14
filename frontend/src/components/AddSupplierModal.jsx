@@ -5,7 +5,6 @@ import {
   validateSupplierForm,
 } from "../features/suppliers/form.js";
 import FeedbackMessage from "../shared/ui/FeedbackMessage.jsx";
-import FormMessage from "../shared/ui/FormMessage.jsx";
 import "../CSS/SupplierModal.css";
 
 const AddSupplierModal = ({ onClose, refreshList }) => {
@@ -89,9 +88,6 @@ const AddSupplierModal = ({ onClose, refreshList }) => {
             <h3 id="supplier-create-title" className="supplier-modal__title">
               New Supplier
             </h3>
-            <p className="supplier-modal__subtitle">
-              Add a supplier with a name and 11-digit phone number.
-            </p>
           </div>
           <button
             type="button"
@@ -116,12 +112,8 @@ const AddSupplierModal = ({ onClose, refreshList }) => {
               disabled={loading}
               className={errors.name ? "is-invalid" : ""}
             />
-            {errors.name ? (
+            {errors.name && (
               <div className="supplier-modal__error">{errors.name}</div>
-            ) : (
-              <FormMessage className="supplier-modal__hint">
-                Use the supplier's display name as it appears in the app.
-              </FormMessage>
             )}
           </div>
 
@@ -139,12 +131,8 @@ const AddSupplierModal = ({ onClose, refreshList }) => {
               disabled={loading}
               className={errors.number ? "is-invalid" : ""}
             />
-            {errors.number ? (
+            {errors.number && (
               <div className="supplier-modal__error">{errors.number}</div>
-            ) : (
-              <FormMessage className="supplier-modal__hint">
-                Digits only. The backend currently expects exactly 11 digits.
-              </FormMessage>
             )}
           </div>
 

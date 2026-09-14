@@ -182,12 +182,8 @@ const AddProductModal = ({ onClose, refreshList }) => {
                 placeholder="e.g. 101"
                 onChange={handleChange}
               />
-              {fieldErrors.productId ? (
+              {fieldErrors.productId && (
                 <FormMessage variant="error">{fieldErrors.productId}</FormMessage>
-              ) : (
-                <FormMessage>
-                  Numeric only. This must stay unique across products.
-                </FormMessage>
               )}
             </div>
 
@@ -203,12 +199,8 @@ const AddProductModal = ({ onClose, refreshList }) => {
                   </option>
                 ))}
               </select>
-              {fieldErrors.supplierId ? (
+              {fieldErrors.supplierId && (
                 <FormMessage variant="error">{fieldErrors.supplierId}</FormMessage>
-              ) : (
-                <FormMessage>
-                  Products are currently grouped by supplier in order entry.
-                </FormMessage>
               )}
             </div>
           </div>
@@ -218,12 +210,8 @@ const AddProductModal = ({ onClose, refreshList }) => {
               Name <span className="req">*</span>
             </label>
             <input name="name" value={form.name} onChange={handleChange} />
-            {fieldErrors.name ? (
+            {fieldErrors.name && (
               <FormMessage variant="error">{fieldErrors.name}</FormMessage>
-            ) : (
-              <FormMessage>
-                Use the name exactly as it should appear in product and order lists.
-              </FormMessage>
             )}
           </div>
 
@@ -240,9 +228,6 @@ const AddProductModal = ({ onClose, refreshList }) => {
           <div className="aom-field">
             <label>Image URL</label>
             <input name="images" value={form.images} onChange={handleChange} />
-            <FormMessage>
-              Optional. Existing product cards will use this value as-is.
-            </FormMessage>
           </div>
         </section>
 

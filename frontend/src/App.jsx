@@ -14,7 +14,6 @@ const routeFallback = (
   <div className="container">
     <PageState
       title="Loading page"
-      description="Preparing the selected workspace."
     />
   </div>
 );

@@ -6,10 +6,16 @@
       "use": "@vercel/static-build",
       "config": { "distDir": "dist" }
     },
-    { "src": "api/index.js", "use": "@vercel/node" }
+    { "src": "api-entry.js", "use": "@vercel/node" }
   ],
   "routes": [
-    { "src": "/api/(.*)", "dest": "/api/index.js" },
-    { "src": "/(.*)", "dest": "/frontend/$1" }
+    { "src": "/api/(.*)", "dest": "/api-entry.js" },
+    { "handle": "filesystem" },
+    { "src": "/assets/(.*)", "dest": "/frontend/assets/$1" },
+    {
+      "src": "/(furniture-icon.png|vite.svg|robots.txt|manifest.json|logo512.png|logo192.png|favicon.ico)",
+      "dest": "/frontend/$1"
+    },
+    { "src": "/(.*)", "dest": "/frontend/index.html" }
   ]
 }

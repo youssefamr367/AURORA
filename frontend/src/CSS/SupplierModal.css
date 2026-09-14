@@ -102,8 +102,8 @@
 
 .supplier-modal__field input:focus {
   outline: none;
-  border-color: #0f766e;
-  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 .supplier-modal__field input.is-invalid {
@@ -161,7 +161,7 @@
 }
 
 .supplier-modal__button--primary {
-  background: #0f766e;
+  background: #2563eb;
   color: #fff;
 }
 

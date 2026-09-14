@@ -78,7 +78,6 @@ const ProductList = () => {
         {loading && (
           <PageState
             title="Loading products"
-            description="We are fetching the current product list."
           />
         )}
 

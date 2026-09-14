@@ -91,7 +91,6 @@ const OrderList = () => {
         {loading && (
           <PageState
             title="Loading orders"
-            description="We are fetching the latest orders."
           />
         )}
 

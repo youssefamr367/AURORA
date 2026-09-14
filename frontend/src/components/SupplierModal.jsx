@@ -8,7 +8,6 @@ import {
   validateSupplierForm,
 } from "../features/suppliers/form.js";
 import FeedbackMessage from "../shared/ui/FeedbackMessage.jsx";
-import FormMessage from "../shared/ui/FormMessage.jsx";
 import InlineConfirm from "../shared/ui/InlineConfirm.jsx";
 import "../CSS/SupplierModal.css";
 
@@ -114,9 +113,6 @@ const SupplierModal = ({ supplier, onClose, refreshList }) => {
             <h3 id="supplier-edit-title" className="supplier-modal__title">
               Edit Supplier
             </h3>
-            <p className="supplier-modal__subtitle">
-              Update supplier details or remove this supplier.
-            </p>
           </div>
           <button
             type="button"
@@ -145,12 +141,8 @@ const SupplierModal = ({ supplier, onClose, refreshList }) => {
               disabled={loading || deleting}
               className={errors.name ? "is-invalid" : ""}
             />
-            {errors.name ? (
+            {errors.name && (
               <div className="supplier-modal__error">{errors.name}</div>
-            ) : (
-              <FormMessage className="supplier-modal__hint">
-                Keep naming consistent with how suppliers appear in product forms.
-              </FormMessage>
             )}
           </div>
 
@@ -168,12 +160,8 @@ const SupplierModal = ({ supplier, onClose, refreshList }) => {
               disabled={loading || deleting}
               className={errors.number ? "is-invalid" : ""}
             />
-            {errors.number ? (
+            {errors.number && (
               <div className="supplier-modal__error">{errors.number}</div>
-            ) : (
-              <FormMessage className="supplier-modal__hint">
-                Digits only. Exactly 11 digits are required by the backend.
-              </FormMessage>
             )}
           </div>
 

@@ -85,9 +85,9 @@
 }
 
 .OrderDashboard .tab.active {
-  background: #1e293b;
+  background: #2563eb;
   color: #fff;
-  border-color: #1e293b;
+  border-color: #2563eb;
 }
 
 .OrderDashboard .search-export {
@@ -105,7 +105,7 @@
 
 .OrderDashboard .export-btn {
   padding: 10px 14px;
-  background: #1e293b;
+  background: #2563eb;
   color: #fff;
   border: none;
   border-radius: 10px;

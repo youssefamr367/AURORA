@@ -8,14 +8,6 @@
   margin: 0 0 8px;
 }
 
-.LookupManager::before {
-  content: "Manage reusable customization options used by products and orders.";
-  display: block;
-  margin-bottom: 16px;
-  color: #64748b;
-  line-height: 1.5;
-}
-
 .lookup-feedback {
   margin-bottom: 12px;
   padding: 10px 12px;
@@ -59,9 +51,9 @@
 }
 
 .tab.active {
-  background: #1e293b;
+  background: #2563eb;
   color: #fff;
-  border-color: #1e293b;
+  border-color: #2563eb;
 }
 
 .add-row {
@@ -79,7 +71,7 @@
 
 .add-row button {
   padding: 10px 16px;
-  background: #1e293b;
+  background: #2563eb;
   color: #fff;
   border: none;
   border-radius: 10px;
@@ -101,7 +93,7 @@
 }
 
 .lookup-list li {
-  padding: 12px 14px;
+  padding: 10px 12px;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
   background: #fff;
@@ -110,8 +102,17 @@
 .lookup-item-main {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
+  min-height: 38px;
+}
+
+.lookup-item-main > span:first-child {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
 .lookup-list .empty {
@@ -129,6 +130,7 @@
   font-size: 0.95rem;
   color: #dc2626;
   cursor: pointer;
+  flex: 0 0 auto;
 }
 
 .del-btn:hover:not(:disabled) {

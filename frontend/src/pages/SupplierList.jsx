@@ -58,7 +58,6 @@ const SupplierList = () => {
         {loading && (
           <PageState
             title="Loading suppliers"
-            description="We are fetching the current supplier list."
           />
         )}
 

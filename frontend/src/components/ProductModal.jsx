@@ -184,9 +184,6 @@ const ProductModal = ({ product, onClose, refreshList }) => {
             <div className="aom-field">
               <label>Product ID</label>
               <input value={form.productId} disabled />
-              <FormMessage>
-                Product ID is fixed here because existing orders may reference it.
-              </FormMessage>
             </div>
 
             <div className="aom-field">
@@ -201,12 +198,8 @@ const ProductModal = ({ product, onClose, refreshList }) => {
                   </option>
                 ))}
               </select>
-              {fieldErrors.supplierId ? (
+              {fieldErrors.supplierId && (
                 <FormMessage variant="error">{fieldErrors.supplierId}</FormMessage>
-              ) : (
-                <FormMessage>
-                  Changing supplier affects how this product appears during order entry.
-                </FormMessage>
               )}
             </div>
           </div>

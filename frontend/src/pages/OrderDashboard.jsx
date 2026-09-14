@@ -113,7 +113,6 @@ const OrderDashboard = () => {
       {loading && (
         <PageState
           title="Loading dashboard"
-          description="We are gathering the latest order activity."
           className="no-results"
         />
       )}
