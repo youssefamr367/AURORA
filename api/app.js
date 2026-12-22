@@ -8,6 +8,14 @@ import { createExpressApp } from "../shared/server/createExpressApp.js";
 import { loadEnvironment } from "../shared/server/loadEnvironment.js";
 import { apiRouteDefinitions } from "../shared/server/routeDefinitions.js";
 import { registerRoutes } from "../shared/server/registerRoutes.js";
+import ProductRoute from "./routes/ProductRoute.js";
+import OrderRoute from "./routes/OrderRoute.js";
+import SupplierRoute from "./routes/SupplierRoute.js";
+import FabricRoute from "./routes/FabricRoute.js";
+import EshraRoute from "./routes/EshraRoute.js";
+import PaintingRoute from "./routes/PaintingRoute.js";
+import MarbleRoute from "./routes/MarbleRoute.js";
+import GlassRoute from "./routes/GlassRoute.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -36,14 +44,14 @@ async function setupRoutes() {
 
   try {
     const routeModules = {
-      product: (await import("./routes/ProductRoute.js")).default,
-      order: (await import("./routes/OrderRoute.js")).default,
-      supplier: (await import("./routes/SupplierRoute.js")).default,
-      fabric: (await import("./routes/FabricRoute.js")).default,
-      eshra: (await import("./routes/EshraRoute.js")).default,
-      painting: (await import("./routes/PaintingRoute.js")).default,
-      marble: (await import("./routes/MarbleRoute.js")).default,
-      glass: (await import("./routes/GlassRoute.js")).default,
+      product: ProductRoute,
+      order: OrderRoute,
+      supplier: SupplierRoute,
+      fabric: FabricRoute,
+      eshra: EshraRoute,
+      painting: PaintingRoute,
+      marble: MarbleRoute,
+      glass: GlassRoute,
     };
 
     registerRoutes(

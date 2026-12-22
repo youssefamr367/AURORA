@@ -1,5 +1,7 @@
 # AURORA
 
+**Live demo:** https://aurora-workshop.vercel.app (Vercel + Neon Postgres, seeded with sample data via `scripts/seed-demo.js`)
+
 An order-tracking system for a furniture workshop. It keeps the product catalogue, the suppliers who build each piece, and every customer order as it moves from **New** through **manufacturing** to **Done** and **finished** — with per-status due dates so slipping orders stand out on the dashboard.
 
 Each product and each order line can specify the materials it is made from: fabric, eshra, painting, marble and glass. The lookup lists for those materials are editable in the app, so the workshop can add a new fabric or finish without a code change.
